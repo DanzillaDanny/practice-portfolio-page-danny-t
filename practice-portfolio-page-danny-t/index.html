@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Danny Thacker — Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Danny Thacker</h1>
+    <p>I make a whole bunch of mistakes until I get it right!</p>
+  </header>
+
+  <main>
+    <section id="about">
+      <img src="20210815_110929.jpg "/>
+      <div class="about-text">
+        <h2>About Me</h2>
+        <p>
+          I’m a software developer with a punk-rock attitude. I like to build and break things or break things building things.
+        Yes, I'm an adult. Yes, I'm a registered voter. You can call this luck. You can call it fate. This page loaded and you’re reading it.
+        I'm happy you're here. Let's talk, or I can just listen.
+        </p>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <ul>
+        <li>HTML &amp; CSS</li>
+        <li>JavaScript (basics)</li>
+        <li>Git &amp; VS Code</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="year"></span> Danny Thacker — <a href="https://github.com/DanzillaDanny" target="_blank" rel="noopener">GitHub</a></p>
+    <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+  </footer>
+</body>
+</html>
